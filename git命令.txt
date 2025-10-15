@@ -3,9 +3,11 @@ git add 文件名：讲指定文件从【工作区】添加到【暂存区】，
 git commit -m "提交说明":将暂存区的文件提交到【本地仓库】
 git status:查看当前仓库状态
 git log:查看提交历史
+git log origin/[分支名]：查看远程分支的提交历史
 
 分支管理：
 git branch：查看所有本地分支，当前分支前会有 * 标记
+git branch -a：查看所有分支，远程分支会以remotes/origin/[分支名]显示
 git branch 分支名：创建新分支
 git checkout 分支名：切换到指定分支
 git merge 分支名：将指定分支的代码合并到当前分支
@@ -19,3 +21,5 @@ git clone 远程仓库地址：从远程克隆一个完整的仓库到本地（�
 
 其他：
 git ls-files：列出所有Git仓库中被跟踪的文件
+git reset HEAD 文件名：从暂存区移除文件，用 git reset HEAD . 可以移除所有文件
+
